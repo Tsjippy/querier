@@ -7,8 +7,8 @@ namespace TSJIPPY\QUERIER;
  * Description:          This plugin adds the role of querier. This allows to give them a certain permission, but not the full rights other users
  * Version:              10.7.2
  * Author:               Ewald Harmsen
- * AuthorURI:            harmseninnigeria.nl
- * Requires at least:    6.3
+ * AuthorURI:            harmsenopmissie.nl
+ * Requires at least:    7.0
  * Requires PHP:         8.3
  * Plugin URI:           https://github.com/Tsjippy/querier
  * Tested:               7.2
